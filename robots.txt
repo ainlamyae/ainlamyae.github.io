@@ -1,2 +1,3 @@
 User-agent: *
+Allow: /coding-interview-sandbox/
 Disallow: /
