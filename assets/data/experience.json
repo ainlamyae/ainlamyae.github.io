@@ -389,6 +389,10 @@
 					"Conducted task-based experiments to measure energy regeneration during real-life usage of the exoskeleton.",
 					"Results compared with practical usage scenarios to assess feasibility; electricity generated was relatively low due to motor characteristics, but indicated potential for energy regeneration with certain limitations."
 				],
+				"date": {
+					"start": "2023-11-01",
+					"end": "2024-03-31"
+				},
 				"media": [
 					{
 						"src": "assets/media/experience/mdrd2024.jpg",
@@ -411,6 +415,10 @@
 					"Integrated musculoskeletal model with customizable anthropometric features (height, mass, athleticism level, handedness, skin temperature) to enhance realism.",
 					"Applied methodology to Human3.6M dataset, demonstrating kinematic similarity to ground truth markers and dynamic plausibility compared to experimental data."
 				],
+				"date": {
+					"start": "2023-06-01",
+					"end": "2023-10-31"
+				},
 				"media": [
 					{
 						"src": "assets/media/experience/sdgp2023.jpg",
