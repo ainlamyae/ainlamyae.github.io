@@ -356,6 +356,29 @@
 			},
 			{
 				"category": "Project",
+				"id": "mars2023",
+				"title": "Myo Armband: Real-Time sEMG & IMU Acquisition and Assistive Control Platform",
+				"description": [
+					"Developed real-time acquisition software for the 8-channel Myo armband (surface EMG at 200 Hz, 9-axis IMU at 50 Hz) on a Raspberry Pi 4B running Linux.",
+					"Implemented a Bluetooth Low Energy driver in Python that communicates directly with the BLED112 dongle over BGAPI, without a vendor SDK.",
+					"Designed a multithreaded, object-oriented 50 Hz control loop with causal EMG envelope filtering (band-pass 20–90 Hz, rectification, low-pass 5 Hz).",
+					"Trained a neural-network regression model to predict joint angle and shoulder torque from EMG, driving a CubeMars AK80-9 actuator over CAN bus with torque limiting and fail-safe shutdown.",
+					"Built a MATLAB/Simulink toolbox (C++ MEX gateway, S-functions, GUIs) for real-time streaming, analysis and visualization.",
+					"Validated the system with automated tests, including a simulated Bluetooth dongle, and published the open-source project with documentation and a project website."
+				],
+				"date": {
+					"start": "2023-01-01",
+					"end": "2023-04-30"
+				},
+				"media": [
+					{
+						"src": "assets/media/experience/maso2023.jpg",
+						"caption": "Myo Armband system architecture: eight sEMG and IMU signals stream over Bluetooth Low Energy to a Raspberry Pi 4B, where they are filtered, processed by a neural network in a 50 Hz control loop, and turned into safe assistive torque for a CAN-bus actuator, with a parallel MATLAB/Simulink path for analysis and visualization"
+					}
+				]
+			},
+			{
+				"category": "Project",
 				"id": "eers2023",
 				"title": "Electrical Energy Regenerative Shoulder Exoskeletons",
 				"description": [
