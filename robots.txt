@@ -1,3 +1,8 @@
+# Crawling is allowed for the whole site, including project pages such as
+# /myo-armband/ and /coding-interview-sandbox/ (needed for search results and
+# LinkedIn link previews). Pages that should stay out of search results carry
+# their own <meta name="robots" content="noindex"> tag.
 User-agent: *
-Allow: /coding-interview-sandbox/
-Disallow: /
+Allow: /
+
+Sitemap: https://ainlamyae.github.io/myo-armband/sitemap.xml
